@@ -6,6 +6,12 @@ I'm a Lead Engineer in the Research Digitalization Laboratory at Gipronickel Ins
 
 [Engineering portfolio](https://docs.google.com/presentation/d/1o4DvOKUnmvNHZa8s3yzo77fRcpN2rIaK/edit) · [LinkedIn](https://www.linkedin.com/in/yudanila/) · [yudaniladi@gmail.com](mailto:yudaniladi@gmail.com)
 
+## Featured project
+
+[**CAD Geometry Evals**](https://github.com/yudanila/cad-geometry-evals) · Python, MCP, FreeCAD
+
+Two plates have the same volume, but one mounting hole is 5 mm off. My MCP tool measures the exported STEP geometry against the drawing and reports the mismatch. The repository includes seven regression tests and a [12-second visual comparison](https://github.com/yudanila/cad-geometry-evals/blob/main/demo.mp4).
+
 ## Selected work
 
 - **PDF redaction.** I built a Python tool that uses local OCR and computer vision to process drawings in batches. Specialists review the redactions before export. In the case [Plancore Personal featured](https://www.linkedin.com/feed/update/urn:li:ugcPost:7495382328165310464/), the team processed **10 drawings in the time it used to take to process one**.
@@ -15,7 +21,7 @@ I'm a Lead Engineer in the Research Digitalization Laboratory at Gipronickel Ins
 
 ## Tools I use
 
-I use Codex and Claude Code to build and test prototypes. My CAD work includes SOLIDWORKS, FreeCAD, SketchUp and nanoCAD. I use Python for document processing and C# for CAD plugins.
+I use Codex and Claude Code to build and test prototypes. My CAD work includes SOLIDWORKS, FreeCAD and nanoCAD. I use Python for document processing and C# for CAD plugins.
 
 ## Engineering projects on GitHub
 
