@@ -4,7 +4,7 @@
 
 I'm a Lead Engineer in the Research Digitalization Laboratory at Gipronickel Institute, part of Nornickel. I work directly with engineers and procurement specialists. We walk through a task together, agree on what a good result looks like, and test the tool I build on their own documents and models.
 
-[Engineering portfolio](https://docs.google.com/presentation/d/1o4DvOKUnmvNHZa8s3yzo77fRcpN2rIaK/edit) · [LinkedIn](https://www.linkedin.com/in/yudanila/)
+[Engineering portfolio](https://docs.google.com/presentation/d/1o4DvOKUnmvNHZa8s3yzo77fRcpN2rIaK/edit) · [LinkedIn](https://www.linkedin.com/in/yudanila/) · [yudaniladi@gmail.com](mailto:yudaniladi@gmail.com)
 
 ## Selected work
 
@@ -12,6 +12,10 @@ I'm a Lead Engineer in the Research Digitalization Laboratory at Gipronickel Ins
 - **SolidWorks AI agent.** In one demo, my prototype generated an editable enclosure from a text prompt in about **20 seconds**. I compared models on response time and how closely the geometry matched the requested dimensions.
 - **DrawingChecker.** I translated two internal checklists into a CAD plugin. When print settings are wrong, it shows the current and expected values. The reviewer flags the issue and the designer makes the change.
 - **Procurement assistant.** I worked with a procurement specialist to turn data from PDFs and spreadsheets into draft Word documents. The specialist reviews and approves each draft before export.
+
+## Tools I use
+
+I use Codex and Claude Code to build and test prototypes. My CAD work includes SOLIDWORKS, FreeCAD, SketchUp and nanoCAD. I use Python for document processing and C# for CAD plugins.
 
 ## Engineering projects on GitHub
 
