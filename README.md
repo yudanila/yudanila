@@ -1,46 +1,18 @@
-# BIM/CAD Automation Developer
+# Danila Yudanov
 
-I build practical tools for BIM/CAD automation, engineering data processing and AI-assisted 3D workflows.
+**AI Product Manager & Builder | Engineering Software & Industrial Automation**
 
-My current focus is on plugins and prototypes for Revit, nanoCAD, Model Studio, IFC, SAT/STEP conversion and BIM parameter analysis.
+I'm a Lead Engineer in the Research Digitalization Laboratory at Gipronickel Institute, part of Nornickel. I work directly with engineers and procurement specialists. We walk through a task together, agree on what a good result looks like, and test the tool I build on their own documents and models.
 
-## Main areas
+[Engineering portfolio](https://docs.google.com/presentation/d/1o4DvOKUnmvNHZa8s3yzo77fRcpN2rIaK/edit) · [LinkedIn](https://www.linkedin.com/in/yudanila/)
 
-* BIM/CAD automation
-* Revit API development
-* nanoCAD and Model Studio workflows
-* IFC, SAT and STEP data exchange
-* BIM parameter mapping and analysis
-* AI-assisted engineering and 3D workflows
+## Selected work
 
-## Tech stack
+- **PDF redaction.** I built a Python tool that uses local OCR and computer vision to process drawings in batches. Specialists review the redactions before export. In the case [Plancore Personal featured](https://www.linkedin.com/feed/update/urn:li:ugcPost:7495382328165310464/), the team processed **10 drawings in the time it used to take to process one**.
+- **SolidWorks AI agent.** In one demo, my prototype generated an editable enclosure from a text prompt in about **20 seconds**. I compared models on response time and how closely the geometry matched the requested dimensions.
+- **DrawingChecker.** I translated two internal checklists into a CAD plugin. When print settings are wrong, it shows the current and expected values. The reviewer flags the issue and the designer makes the change.
+- **Procurement assistant.** I worked with a procurement specialist to turn data from PDFs and spreadsheets into draft Word documents. The specialist reviews and approves each draft before export.
 
-* C#
-* .NET Framework
-* Revit API
-* nanoCAD API
-* Model Studio CS
-* IFC
-* SAT / STEP
-* Excel-based parameter mapping
-* Python for data processing and CAD experiments
+## Engineering projects on GitHub
 
-## Featured projects
-
-| Project                       | Description                                                                                                     | Status               |
-| ----------------------------- | --------------------------------------------------------------------------------------------------------------- | -------------------- |
-| RFA to IFC/SAT Converter      | Revit plugin for batch conversion of RFA families to IFC and SAT with parameter mapping                         | In development       |
-| SAT to Model Studio Equipment | nanoCAD / Model Studio plugin for converting imported SAT geometry into equipment objects                       | Prototype            |
-| BIM Parameter Analyzer        | Tools for analyzing BIM/CDE parameters and model data                                                           | Research / prototype |
-| STEP/SAT to GOST Drawing      | Prototype workflow for generating engineering drawings from STEP/SAT models according to GOST/ESKD requirements | Concept / prototype  |
-
-## What I am working on now
-
-* Automating RFA to IFC/SAT conversion
-* Transferring BIM parameters between Revit and Model Studio workflows
-* Creating Model Studio equipment from imported SAT geometry
-* Exploring AI-assisted workflows for BIM data analysis and engineering documentation
-
-## Portfolio goal
-
-This GitHub profile is used as a technical portfolio for BIM/CAD automation projects, engineering plugins and applied AI tools for 3D workflows.
+[BIM Parameter Analyzer](https://github.com/yudanila/bim-parameter-analyzer) · [RFA to IFC/SAT Converter](https://github.com/yudanila/rfa-to-ifc-sat-converter) · [SAT to Model Studio Equipment](https://github.com/yudanila/sat-to-modelstudio_equipment)
